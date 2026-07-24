@@ -268,7 +268,7 @@ document.addEventListener('DOMContentLoaded', () => {
         data.message ? `Message: ${data.message}` : null,
       ].filter(Boolean).join('\n');
  
-      const whatsappUrl = `https://wa.me/2348000000000?text=${encodeURIComponent(lines)}`;
+      const whatsappUrl = `wa.me/14234326119?text=${encodeURIComponent(lines)}`;
  
       formSuccess.textContent = 'Order details ready — opening WhatsApp...';
       window.open(whatsappUrl, '_blank', 'noopener');
